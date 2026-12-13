@@ -11,7 +11,7 @@
       <div
         class="p-5 text-center bg-image w-100 h-100 rounded-3"
         style="
-          background-image: url('assets/images/CantineVersion2.jpg');
+          background-image: url(&quot;assets/images/CantineVersion2.jpg&quot;);
           background-repeat: no-repeat;
           background-size: cover;
           background-position: center;
@@ -286,7 +286,7 @@
               <!--               <li class="nav-item">
                 <a class="nav-link" href="#/Messages">Messages</a>
               </li> -->
-<!--               <li class="nav-item">
+              <!--               <li class="nav-item">
                 <a class="nav-link" href="#/Nécrologie">Nécrologie</a>
               </li> -->
 
@@ -321,10 +321,10 @@
                       >Ciza 2</a
                     >
                   </li>
-                   <li>
+                  <li>
                     <hr class="dropdown-divider" />
                   </li>
-                   <li>
+                  <li>
                     <a
                       class="dropdown-item rainbow-item"
                       href="#/CiluAvecTshotsho"
@@ -332,13 +332,12 @@
                       >Ciza 3</a
                     >
                   </li>
-
-                 
                 </ul>
               </li>
 
               <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle"
+                <a
+                  class="nav-link dropdown-toggle"
                   href="#"
                   id="loisirDropdown"
                   role="button"
@@ -362,7 +361,7 @@
                 </ul>
               </li>
 
-               <li class="nav-item dropdown">
+              <li class="nav-item dropdown">
                 <a
                   class="nav-link dropdown-toggle"
                   href="#"
@@ -376,6 +375,17 @@
                   >🎄
                 </a>
                 <ul class="dropdown-menu">
+                  <li>
+                    <a
+                      class="dropdown-item"
+                      [routerLink]="['/MotownChrismas', 'x061dqB6rYc']"
+                      >Best Motown Christmas Songs Playlist 2027</a
+                    >
+                  </li>
+
+                  <li>
+                    <hr class="dropdown-divider" />
+                  </li>
                   <li>
                     <a
                       class="dropdown-item"
@@ -398,17 +408,7 @@
                   <li>
                     <hr class="dropdown-divider" />
                   </li>
-<li>
-                    <a
-                      class="dropdown-item"
-                      [routerLink]="['/MotownChrismas', 'x061dqB6rYc']"
-                      >Best Motown Christmas Songs Playlist 2027</a
-                    >
-                  </li>
 
-                  <li>
-                    <hr class="dropdown-divider" />
-                  </li>
                   <li>
                     <a
                       class="dropdown-item"
@@ -488,7 +488,7 @@
                     >
                   </li>
                 </ul>
-              </li> 
+              </li>
               <li class="nav-item dropdown">
                 <a
                   class="nav-link dropdown-toggle"
@@ -529,7 +529,7 @@
                   data-bs-toggle="dropdown"
                   aria-expanded="false"
                 >
-                 Musique moderne congolaise
+                  Musique moderne congolaise
                 </a>
 
                 <ul class="dropdown-menu" style="z-index: 200">
@@ -545,7 +545,7 @@
                   </li>
                 </ul>
               </li>
-              
+
               <li class="nav-item dropdown">
                 <a
                   class="nav-link dropdown-toggle"
@@ -569,9 +569,6 @@
                   </li>
                 </ul>
               </li>
-
-
-
             </ul>
 
             <form class="d-flex mx-auto" role="search" (ngSubmit)="onSearch()">
